@@ -127,7 +127,7 @@
         gallium {
             bindings = <
 &trans          &trans        &trans            &trans      &trans       &trans       &trans       &trans           &trans            &trans             &trans         &trans
-&kp GLOBE       &kp B         &kp L             &kp D       &kp C        &kp V        &kp J        &kp Y            &kp O             &kp U              &kp COMMA      &kp K_SLEEP
+&kp GLOBE       &kp B         &kp L             &kp D       &kp C        &kp V        &kp J        &kp Y            &kp O             &kp U              &kp COMMA      &kp BACKSLASH
 &kp ESCAPE      &kp N         &kp R             &kp T       &kp S        &kp G        &kp P        &kp H            &kp A             &kp E              &kp I          &kp SLASH
 &kp LEFT_SHIFT  &kp X         &kp Q             &kp M       &kp W        &kp Z        &kp K        &kp F            &kp SINGLE_QUOTE  &kp SEMICOLON      &kp PERIOD     &kp RIGHT_SHIFT
                 &kp LEFT_GUI  &kp LEFT_CONTROL  &kp ESCAPE  &lt 3 SPACE  &lt 1 TAB    &lt 2 ENTER  &lt 4 BACKSPACE  &kp DELETE        &kp RIGHT_CONTROL  &kp RIGHT_GUI
